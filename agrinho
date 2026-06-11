@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Primeiro Site</title>
+    <style>
+        /* CSS: Controla as cores e o layout */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f9;
+            color: #333;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            margin: 0;
+        }
+        .container {
+            background-color: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+        button {
+            background-color: #007bff;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            font-size: 16px;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+        button:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HTML: Define o conteúdo da página -->
+    <div class="container">
+        <h1>Bem-vindo ao meu site!</h1>
+        <p>Este é um exemplo simples usando HTML, CSS e JavaScript.</p>
+        <h2 id="contador">0</h2>
+        <button id="botao">Clique aqui</button>
+    </div>
+
+    <script>
+        <!-- JS: Adiciona interatividade -->
+        const botao = document.getElementById('botao');
+        const contador = document.getElementById('contador');
+        let cliques = 0;
+
+        botao.addEventListener('click', () => {
+            cliques++;
+            contador.textContent = cliques;
+        });
+    </script>
+
+</body>
+</html>
